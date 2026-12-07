@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<plugins>
+    <pyqgis_plugin name="Panel - Trasy Rowerowe v0.2.2" version="0.2.2">
+        <description>Rysowanie, edycja, ewidencja i prezentacja tras rowerowych</description>
+        <about>Panel roboczy tras rowerowych z GeoStreet i bezpośrednim eksportem do Google Earth Pro.</about>
+        <version>0.2.2</version>
+        <qgis_minimum_version>3.36</qgis_minimum_version>
+        <qgis_maximum_version>3.99</qgis_maximum_version>
+        <author_name>Tomasz Kamiński</author_name>
+        <file_name>Panel_TrasyRowerowe.0.2.2.zip</file_name>
+        <download_url>https://kbgitr-gis.github.io/qgis-plugins/plugins/Panel_TrasyRowerowe.0.2.2.zip</download_url>
+        <category>Vector</category>
+        <experimental>True</experimental>
+        <deprecated>False</deprecated>
+    </pyqgis_plugin>
+</plugins>
