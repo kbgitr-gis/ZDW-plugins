@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <plugins>
-    <pyqgis_plugin name="KBGiTR - Trasy Rowerowe ZDW" version="0.2.2">
+    <pyqgis_plugin name="KBGiTR - Trasy Rowerowe ZDW" version="0.2.3">
         <description>Rysowanie, edycja, ewidencja i prezentacja tras rowerowych</description>
         <about>Panel roboczy tras rowerowych z GeoStreet i bezpośrednim eksportem do Google Earth Pro.</about>
-        <version>0.2.2</version>
+        <version>0.2.3</version>
         <qgis_minimum_version>3.36</qgis_minimum_version>
         <qgis_maximum_version>3.99</qgis_maximum_version>
         <author_name>Tomasz Kamiński</author_name>
-        <file_name>TrasyRowerowe.0.2.2.zip</file_name>
-        <download_url>https://kbgitr-gis.github.io/ZDW-plugins/plugins/TrasyRowerowe.0.2.2.zip</download_url>
+        <file_name>TrasyRowerowe.0.2.3.zip</file_name>
+        <download_url>https://kbgitr-gis.github.io/ZDW-plugins/plugins/TrasyRowerowe.0.2.3.zip</download_url>
         <category>Vector</category>
         <experimental>True</experimental>
         <deprecated>False</deprecated>
