@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <plugins>
-    <pyqgis_plugin name="Panel - Trasy Rowerowe v0.2.2" version="0.2.2">
+    <pyqgis_plugin name="KBGiTR - Trasy Rowerowe ZDW" version="0.2.2">
         <description>Rysowanie, edycja, ewidencja i prezentacja tras rowerowych</description>
         <about>Panel roboczy tras rowerowych z GeoStreet i bezpośrednim eksportem do Google Earth Pro.</about>
         <version>0.2.2</version>
