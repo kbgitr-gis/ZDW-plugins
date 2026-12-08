@@ -7,8 +7,8 @@
         <qgis_minimum_version>3.36</qgis_minimum_version>
         <qgis_maximum_version>3.99</qgis_maximum_version>
         <author_name>Tomasz Kamiński</author_name>
-        <file_name>Panel_TrasyRowerowe.0.2.2.zip</file_name>
-        <download_url>https://kbgitr-gis.github.io/ZDW-plugins/plugins/Panel_TrasyRowerowe.0.2.2.zip</download_url>
+        <file_name>TrasyRowerowe.0.2.2.zip</file_name>
+        <download_url>https://kbgitr-gis.github.io/ZDW-plugins/plugins/TrasyRowerowe.0.2.2.zip</download_url>
         <category>Vector</category>
         <experimental>True</experimental>
         <deprecated>False</deprecated>
