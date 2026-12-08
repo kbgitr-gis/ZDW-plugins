@@ -39,4 +39,17 @@
         <experimental>False</experimental>
         <deprecated>False</deprecated>
     </pyqgis_plugin>
+    <pyqgis_plugin name="KBGiTR  Lokalizator działek ZDW" version="2.02">
+        <description>Wyszukiwanie działek z filtrami TERYT, zoom do obiektu.</description>
+        <about>Wtyczka lokalizująca działki w warstwach QGIS z obsługą słownika TERYT.</about>
+        <version>2.02</version>
+        <qgis_minimum_version>3.28</qgis_minimum_version>
+        <qgis_maximum_version>3.99</qgis_maximum_version>
+        <author_name>Tomasz Kamiński</author_name>
+        <file_name>Lokalizator_KBGITR.2.02.zip</file_name>
+        <download_url>https://kbgitr-gis.github.io/ZDW-plugins/plugins/Lokalizator_KBGITR.2.02.zip</download_url>
+        <category>Plugins</category>
+        <experimental>False</experimental>
+        <deprecated>False</deprecated>
+    </pyqgis_plugin>
 </plugins>
