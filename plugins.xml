@@ -20,8 +20,8 @@
         <qgis_minimum_version>3.34</qgis_minimum_version>
         <qgis_maximum_version>3.99</qgis_maximum_version>
         <author_name>kod:v2 Tomasz Kamiński, kod:v1 Piotr Bożek</author_name>
-        <file_name>ArchiwumZDW_v2.11.zip</file_name>
-        <download_url>https://kbgitr-gis.github.io/ZDW-plugins/plugins/ArchiwumZDW_v2.11.zip</download_url>
+        <file_name>ArchiwumZDW.2.11.zip</file_name>
+        <download_url>https://kbgitr-gis.github.io/ZDW-plugins/plugins/ArchiwumZDW.2.11.zip</download_url>
         <category>GIS</category>
         <experimental>False</experimental>
         <deprecated>False</deprecated>
